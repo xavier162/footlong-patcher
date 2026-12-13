@@ -12,7 +12,8 @@ no PC needed.
 The patcher takes the game you have installed, adds the mod loader to it, and installs it again. It keeps the original, so you
 can go back whenever you want. When there is a newer mod loader, the patcher offers it the next time you open it.
 
-Works with game versions 20261124C and 20261204F.
+You can patch any version of the game. I've tested 20261124C and 20261204F; other versions are not tested by me, so mods may
+not work on them.
 
 ## How to use it
 

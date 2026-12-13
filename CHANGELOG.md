@@ -1,5 +1,9 @@
 # What changed
 
+## 1.1 (2026-12-13)
+
+- You can now patch any version of the game. Versions I haven't tested show a note first.
+
 ## 1.0 (2026-12-13)
 
 - First version.
