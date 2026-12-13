@@ -2,44 +2,32 @@
 
 <img src="images/icon.png" width="128" alt="Footlong Patcher icon">
 
-A Quest app that adds the H3VRMP mod loader (Melon Patch) to your own copy of the game, right on the headset. No PC needed.
-By watermeloncat.
+A Quest app that adds the H3VRMP mod loader to your own copy of the game, so you can use mods. It all happens on the headset,
+no PC needed.
 
-**Unofficial fan project, not made by or linked to the game's developer.** There are no game files here: the patcher works on
-the copy you bought and installed from the Meta store, and refuses copies of the game from anywhere else.
+**[Download FootlongPatcher.apk](https://github.com/xavier162/footlong-patcher/releases/latest/download/FootlongPatcher.apk)**
 
-## Beta: read this first
+## How it works
 
-This is a first beta. It has been tested on a Quest 3 with test copies, **not yet on a game installed from the store**. Back up
-anything you can't lose. If it doesn't work for you, use **Restore original game**, or uninstall the game and install it again
-from the store.
+The patcher takes the game you have installed, adds the mod loader to it, and installs it again. It keeps the original, so you
+can go back whenever you want. When there is a newer mod loader, the patcher offers it the next time you open it.
 
-## Download
-
-**[FootlongPatcher.apk](https://github.com/xavier162/footlong-patcher/releases/latest/download/FootlongPatcher.apk)** (what changed: [CHANGELOG.md](CHANGELOG.md))
-
-Supported game versions: 20261124C and 20261204F.
+Works with game versions 20261124C and 20261204F.
 
 ## How to use it
 
-1. Install the APK on your Quest, for example with SideQuest. It appears under **Unknown Sources** as Footlong Patcher.
-2. Open it and choose the game.
+1. Install the APK on your Quest, for example with SideQuest.
+2. Open **Footlong Patcher** from Unknown Sources and choose the game.
 3. Pick how to patch:
-   - **Keep my saves** needs wireless debugging. You type in a 6-digit code once.
-   - **Quick patch** needs no setup, but **deletes your saves**.
-4. Press **Patch** and say yes when the headset asks to remove and install the game.
-5. Start the game. Mods go in from the wrist menu: **Mods > Import ZIP**.
+   - **Keep my saves** - uses wireless debugging. You type in a 6-digit code once.
+   - **Quick patch** - no setup, but it deletes your saves.
+4. Press **Patch** and follow the steps.
+5. Start the game and add mods from the wrist menu: **Mods > Import ZIP**.
 
-**Game updates:** the store can't update a patched game. Restore the original, update it in the store, then patch again.
+**When the game gets an update:** press **Restore original game**, update it in the store, then patch it again.
 
-**Mod loader updates:** the patcher checks this page when you open it and offers a newer mod loader when there is one. Your saves
-and mods stay.
+## More
 
-## What is in this repository
+[What changed](CHANGELOG.md) | [Multiplayer mod](https://github.com/xavier162/h3mp2) | [Software used](THIRD-PARTY.md)
 
-- The app itself is under [Releases](https://github.com/xavier162/footlong-patcher/releases). It is signed as `CN=Footlong Patcher`. SHA-256 of the certificate:
-  `b64703c5750cf4eaa2286b9d9df98066d2d87cea405d8a87036bd7693417ce2f`
-- `loaders.txt` - the mod loaders and the game versions they work with. The first line is a signature; the patcher ignores the
-  list unless it was signed with the developer's key.
-- `loaders/<version>/` - the mod loader's files. The patcher checks each one's size and SHA-256.
-- [THIRD-PARTY.md](THIRD-PARTY.md) and `licenses/` - other people's software inside the app and the loader.
+By watermeloncat. Unofficial fan project.
