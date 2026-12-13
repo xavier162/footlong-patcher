@@ -10,7 +10,7 @@ no PC needed.
 ## How it works
 
 The patcher takes the game you have installed, adds the mod loader to it, and installs it again. It keeps the original, so you
-can go back whenever you want. When there is a newer mod loader, the patcher offers it the next time you open it.
+can go back whenever you want. It looks for new versions of itself and of the mod loader each time you open it.
 
 You can patch any version of the game. I've tested 20261124C and 20261204F; other versions are not tested by me, so mods may
 not work on them.
@@ -29,6 +29,6 @@ not work on them.
 
 ## More
 
-[What changed](CHANGELOG.md) | [Multiplayer mod](https://github.com/xavier162/h3mp2) | [Software used](THIRD-PARTY.md)
+[What changed](CHANGELOG.md) | [Multiplayer mod](https://github.com/xavier162/h3mp2)
 
 By watermeloncat. Unofficial fan project.
