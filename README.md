@@ -2,8 +2,8 @@
 
 <img src="images/icon.png" width="128" alt="Footlong Patcher icon">
 
-A Quest app that adds the H3VRMP mod loader to your own copy of the game, so you can use mods. It all happens on the headset,
-no PC needed.
+A Quest app that adds the H3VRMP mod loader to your own copy of the game, so you can use mods. The patching all
+happens on the headset.
 
 **[Download FootlongPatcher.apk](https://github.com/xavier162/footlong-patcher/releases/latest/download/FootlongPatcher.apk)**
 
@@ -14,6 +14,16 @@ can go back whenever you want. It looks for new versions of itself and of the mo
 
 You can patch any version of the game. I've tested 20261124C and 20261204F; other versions are not tested by me, so mods may
 not work on them.
+
+## What you need
+
+- **A Meta Quest.** I've tested it on a Quest 3.
+- **Your own copy of the game from the Meta store**, installed and started at least once.
+- **Developer mode turned on.** You turn it on for your headset in the Meta Horizon phone app; Meta asks you to register as a
+  developer first, which is free.
+- **SideQuest** or another way to install an APK. You need this once, the patcher updates itself after that.
+- **Internet**, and Wi-Fi if you want to keep your saves.
+- **About 1 GB of free space.**
 
 ## How to use it
 
