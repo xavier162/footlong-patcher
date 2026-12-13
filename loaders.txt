@@ -1,0 +1,11 @@
+H3VRMP-LOADERS 1 MEYCIQCq54T6QKK7cKks/zqBY1c1PtoWWzU5I/s1gddpkMciuwIhANrkH7A6rHCgq265ANfbPg1rw2sf43wUuYH7YEduaDA5
+serial 1
+loader 2.6 needs 12
+game 200542 20261124C
+game 200584 20261204F
+file libEOSSDK.so 25670048 39555e023532f4c15e92801f3b053355b89e9b644ec109780fbd4634fedd1cf7 loaders/2.6/libEOSSDK.so
+file libfrida-gadget.config.so 88 1eacbf571f0151672ee840822d5ed2b2deae1b957f6e2698ad74cc6624614490 loaders/2.6/libfrida-gadget.config.so
+file libfrida-gadget.so 25134832 d545eef5021983ef8e0d5c5648be5bb64d68cee88761660481ad681aca71bc0d loaders/2.6/libfrida-gadget.so
+file libh3vrmp_modloader.so 1552208 ab31a588459611bd0bfe53bc017cbb26e518696ba8521aab54f9622625b0adaf loaders/2.6/libh3vrmp_modloader.so
+file libscript.so 64275 9b0197db27fcc49aed1c846914b1d2f20b5e635f42928c9b40ac65525235c8fd loaders/2.6/libscript.so
+file loader.dex 1360396 e84d62348660437053fbe040b770015b12342efe6efabc9658421d38891a7f6c loaders/2.6/loader.dex
