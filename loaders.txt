@@ -1,9 +1,10 @@
-H3VRMP-LOADERS 1 MEQCICLA0TQtJZUejnj7exIXX7K4SzugtewZU3ftkUQH25cTAiA/Cfc1emB1OLNLFJxTUMMt7y9u1IRiqb0R0oCqpPlHFg==
-serial 4
+H3VRMP-LOADERS 1 MEUCIBgFhBO709Hm/FMdVI6wRI1jV89Mn/cbbGts8W9emL2oAiEAngg9i6YqlpFVfT3R2uhPML4vreEMrbEjmdC77mve4V8=
+serial 5
 patcher 14 1.2 23287168 f2a0398c598b232b26d767311ade8e8e84bcee8abe1eabefd2b4c73f4afb1fac https://github.com/xavier162/footlong-patcher/releases/download/v1.2/FootlongPatcher.apk
 loader 2.7 needs 12
 game 200542 20261124C
 game 200584 20261204F
+game 200596 20261210B
 file libEOSSDK.so 25670048 39555e023532f4c15e92801f3b053355b89e9b644ec109780fbd4634fedd1cf7 loaders/2.7/libEOSSDK.so
 file libfrida-gadget.config.so 88 1eacbf571f0151672ee840822d5ed2b2deae1b957f6e2698ad74cc6624614490 loaders/2.7/libfrida-gadget.config.so
 file libfrida-gadget.so 25134832 d545eef5021983ef8e0d5c5648be5bb64d68cee88761660481ad681aca71bc0d loaders/2.7/libfrida-gadget.so

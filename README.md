@@ -12,7 +12,7 @@ happens on the headset.
 The patcher takes the game you have installed, adds the mod loader to it, and installs it again. It keeps the original, so you
 can go back whenever you want. It looks for new versions of itself and of the mod loader each time you open it.
 
-You can patch any version of the game. I've tested 20261124C and 20261204F; other versions are not tested by me, so mods may
+You can patch any version of the game. I've tested 20261124C, 20261204F and 20261210B; other versions are not tested by me, so mods may
 not work on them.
 
 ## What you need
