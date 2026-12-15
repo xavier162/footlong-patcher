@@ -1,5 +1,10 @@
 # What changed
 
+## 1.5 (2026-12-16)
+
+- Fixed: some real copies of the game were refused as "not the store version". That check is gone.
+- The patcher still stops when the game file is damaged or already has a mod loader in it.
+
 ## 1.4 (2026-12-15)
 
 - Comes with mod loader 2.9. Press Update mod loader in the patcher to put it on a game you patched before.

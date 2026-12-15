@@ -1,6 +1,6 @@
-H3VRMP-LOADERS 1 MEQCIA+zhrfDIFtvsrA0++dlHIi4pYbkjALpmw7hUo8rg9T6AiB/vM4Il0qT9jaPEW4Ds8GpgoK6cCA4s+hvE8jYsiU6ww==
-serial 8
-patcher 16 1.4 23332224 1ddb3c15f5039eb1896ddcbb6c66443a6151a03315b32a8a79d0ebeae661f37d https://github.com/xavier162/footlong-patcher/releases/download/v1.4/FootlongPatcher.apk
+H3VRMP-LOADERS 1 MEQCIHrn291tOvGvy3LEtM1cE7JgtTJ054JhzCk+bAnSP2yaAiA6QgTIFd0IhyJKMVpyMvRNLwGDxxbeq8kfWKoKfF+Tsg==
+serial 9
+patcher 17 1.5 23332158 aa1614927909f811eaae0b733f7852a29bd27cae2a57026bd76768fee261c5a5 https://github.com/xavier162/footlong-patcher/releases/download/v1.5/FootlongPatcher.apk
 loader 2.9 needs 12
 game 200542 20261124C
 game 200584 20261204F
