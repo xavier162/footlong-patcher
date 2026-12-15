@@ -1,6 +1,16 @@
-H3VRMP-LOADERS 1 MEYCIQDNwgggKJofos1Jrrv1f9ADjGdsgz3RZMcHveih1Dz9JgIhAKzcEGMueHwERuJh9jcXsorAOu0rArdfysiwBhbSBj2K
-serial 6
-patcher 15 1.3 23287168 3293bc6db499bf0ae07ee1d87f4e1e066af2d910781d7267214792fe35ffbc8a https://github.com/xavier162/footlong-patcher/releases/download/v1.3/FootlongPatcher.apk
+H3VRMP-LOADERS 1 MEQCIA+zhrfDIFtvsrA0++dlHIi4pYbkjALpmw7hUo8rg9T6AiB/vM4Il0qT9jaPEW4Ds8GpgoK6cCA4s+hvE8jYsiU6ww==
+serial 8
+patcher 16 1.4 23332224 1ddb3c15f5039eb1896ddcbb6c66443a6151a03315b32a8a79d0ebeae661f37d https://github.com/xavier162/footlong-patcher/releases/download/v1.4/FootlongPatcher.apk
+loader 2.9 needs 12
+game 200542 20261124C
+game 200584 20261204F
+game 200596 20261210B
+file libEOSSDK.so 25670048 39555e023532f4c15e92801f3b053355b89e9b644ec109780fbd4634fedd1cf7 loaders/2.9/libEOSSDK.so
+file libfrida-gadget.config.so 88 1eacbf571f0151672ee840822d5ed2b2deae1b957f6e2698ad74cc6624614490 loaders/2.9/libfrida-gadget.config.so
+file libfrida-gadget.so 25134832 d545eef5021983ef8e0d5c5648be5bb64d68cee88761660481ad681aca71bc0d loaders/2.9/libfrida-gadget.so
+file libh3vrmp_modloader.so 1653024 2955373956ced0be0f0a954a639851bc775eef1f31813be5afbb29fe74e23e8e loaders/2.9/libh3vrmp_modloader.so
+file libscript.so 85468 06d83f5b5bb5ad64ea0bbf59b1fb1b601acd6f0f03993db356cb95e81085dfb4 loaders/2.9/libscript.so
+file loader.dex 1360396 e84d62348660437053fbe040b770015b12342efe6efabc9658421d38891a7f6c loaders/2.9/loader.dex
 loader 2.7 needs 12
 game 200542 20261124C
 game 200584 20261204F

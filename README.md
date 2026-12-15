@@ -34,6 +34,7 @@ not work on them.
    - **Quick patch** - no setup, but it deletes your saves.
 4. Press **Patch** and follow the steps.
 5. Start the game and add mods from the wrist menu: **Mods > Import ZIP**.
+   To remove one, open it there and press **Delete mod**.
 
 **When the game gets an update:** press **Restore original game**, update it in the store, then patch it again.
 

@@ -1,5 +1,13 @@
 # What changed
 
+## 1.4 (2026-12-15)
+
+- Comes with mod loader 2.9. Press Update mod loader in the patcher to put it on a game you patched before.
+- New: delete a mod in the headset. Open it on the wrist menu's Mods page and press Delete mod. It asks first.
+- New: the Mods page shows whether a mod is OFFICIAL (an H3VRMP release, unchanged), a CHANGED COPY of one, or UNOFFICIAL.
+- New: a Credits button on the title menu.
+- Loading fix.
+
 ## 1.3 (2026-12-15)
 
 - Fixed: Open settings now reaches Android's settings on current Quest software. Press Open on the Settings page that comes up,
