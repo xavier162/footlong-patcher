@@ -1,5 +1,10 @@
 # What changed
 
+## 1.6 (2026-12-16)
+
+- Fixed: the restart step while patching. The button now says Restart now, and the patcher opens again by itself on the same page.
+- Fixed: when the game's big content file was missing, the patcher kept asking for a restart. It now says the files are missing and what to do.
+
 ## 1.5 (2026-12-16)
 
 - Fixed: some real copies of the game were refused as "not the store version". That check is gone.
