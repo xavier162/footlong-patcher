@@ -38,6 +38,10 @@ not work on them.
 
 **When the game gets an update:** press **Restore original game**, update it in the store, then patch it again.
 
+**Does it say "This game already has a mod loader" or "The original game is missing"?** If your mods work, you can leave it like
+that. Otherwise press **Start over**: the patcher removes the game, you install it again from the Meta store, start it once, and
+patch it. You can keep your saves. Don't uninstall the patcher in between, it holds them.
+
 ## More
 
 [What changed](CHANGELOG.md) | [Multiplayer mod](https://github.com/xavier162/h3mp2)

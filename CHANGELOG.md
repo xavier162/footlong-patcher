@@ -1,5 +1,13 @@
 # What changed
 
+## 1.7 (2026-12-16)
+
+- New: Start over, for when the patcher says the game already has a mod loader or the original game is missing. It removes the
+  game, so you can install it again from the Meta store and patch it.
+  - Keep my saves copies your saves first and puts them back when you patch. Needs wireless debugging. Don't uninstall the
+    patcher in between, it holds your saves.
+  - Delete everything needs no wireless debugging, but your saves are gone.
+
 ## 1.6 (2026-12-16)
 
 - Fixed: the restart step while patching. The button now says Restart now, and the patcher opens again by itself on the same page.
