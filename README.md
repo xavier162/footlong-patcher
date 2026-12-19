@@ -42,6 +42,9 @@ not work on them.
 that. Otherwise press **Start over**: the patcher removes the game, you install it again from the Meta store, start it once, and
 patch it. You can keep your saves. Don't uninstall the patcher in between, it holds them.
 
+**Does it say "Wireless debugging is off"?** Android turns it off when your headset restarts or changes Wi-Fi. Turn it on again
+in Settings > System > Developer options > Wireless debugging, then press **Try again**. You don't need to pair again.
+
 ## More
 
 [What changed](CHANGELOG.md) | [Multiplayer mod](https://github.com/xavier162/h3mp2)

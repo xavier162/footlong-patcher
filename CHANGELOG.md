@@ -1,5 +1,14 @@
 # What changed
 
+## 1.8 (2026-12-20)
+
+- Fixed: "Timed out while trying to find a valid host address and port" when you restore or patch with Keep my saves. Android
+  turns wireless debugging off when your headset restarts or changes Wi-Fi. The patcher now tells you, shows how to turn it
+  back on, and has a Try again button. You don't need to pair again.
+- Fixed: when wireless debugging is on but the patcher couldn't find it, it now looks for it on the headset itself.
+- Headsets with more than one account: Keep my saves only works in the main account, the patcher stops before it changes
+  anything when another account still has the game, and the patched game is only installed for your own account.
+
 ## 1.7 (2026-12-16)
 
 - New: Start over, for when the patcher says the game already has a mod loader or the original game is missing. It removes the
