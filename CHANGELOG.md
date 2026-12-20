@@ -1,5 +1,19 @@
 # What changed
 
+## Footlong Patcher for Venture 1.0 (2026-12-21)
+
+- New: a Windows patcher for the game in Venture on PC. It adds the same mod loader as the Quest patcher, from the same signed
+  list, keeps the original game file so you can remove it again, and installs mod ZIPs for you.
+
+## Mod loader 2.10 (2026-12-21)
+
+- Works with game version 20261215C. Open Footlong Patcher and it offers the new loader.
+- New: the **Drop mod ZIPs here** folder in the game's files. Copy a mod ZIP into it and the game installs it by itself within a
+  few seconds; a new mod starts turned off. What happened is written to Imports.txt in the same folder.
+- Fixed: on headsets with more than one account, mods didn't load and Import ZIP did nothing in the other accounts.
+- Fixed: the Mods page didn't show up when the game was held up at start, for example by the "finding position in room" window.
+- Import ZIP now tells you when the file picker didn't open, or when you cancelled.
+
 ## 1.8 (2026-12-20)
 
 - Fixed: "Timed out while trying to find a valid host address and port" when you restore or patch with Keep my saves. Android

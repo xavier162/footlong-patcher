@@ -12,7 +12,7 @@ happens on the headset.
 The patcher takes the game you have installed, adds the mod loader to it, and installs it again. It keeps the original, so you
 can go back whenever you want. It looks for new versions of itself and of the mod loader each time you open it.
 
-You can patch any version of the game. I've tested 20261124C, 20261204F and 20261210B; other versions are not tested by me, so mods may
+You can patch any version of the game. I've tested 20261124C, 20261204F, 20261210B and 20261215C; other versions are not tested by me, so mods may
 not work on them.
 
 ## What you need
@@ -35,6 +35,8 @@ not work on them.
 4. Press **Patch** and follow the steps.
 5. Start the game and add mods from the wrist menu: **Mods > Import ZIP**.
    To remove one, open it there and press **Delete mod**.
+   You can also copy mod ZIPs into the **Drop mod ZIPs here** folder in the game's folder under Android/data, inside files;
+   the game installs them by itself while it runs.
 
 **When the game gets an update:** press **Restore original game**, update it in the store, then patch it again.
 
@@ -44,6 +46,21 @@ patch it. You can keep your saves. Don't uninstall the patcher in between, it ho
 
 **Does it say "Wireless debugging is off"?** Android turns it off when your headset restarts or changes Wi-Fi. Turn it on again
 in Settings > System > Developer options > Wireless debugging, then press **Try again**. You don't need to pair again.
+
+## On PC (Venture)
+
+**[Download Footlong Patcher for Venture](https://github.com/xavier162/footlong-patcher/releases/download/venture-1.0/FootlongPatcherForVenture.zip)** (Windows)
+
+The same mod loader for the game in Venture on your PC. Unzip it and open **Footlong Patcher for Venture.exe**.
+
+1. Install the game in Venture, start it once and close it again.
+2. Press **Add mod loader**.
+3. Press **Install a mod ZIP...** and pick your mods, for example Multiplayer. Start the game and turn them on at the station.
+
+**When Venture updates the game:** open the patcher and press **Add mod loader** again. Close the game in Venture before you
+press anything. **Remove mod loader** puts the original game file back; your saves and mods stay.
+
+Windows may warn you the first time you open it, because the program isn't signed. Press **More info** > **Run anyway**.
 
 ## More
 
