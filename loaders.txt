@@ -1,6 +1,7 @@
-H3VRMP-LOADERS 1 MEUCIAexlQzKVoImXTJyrlXDgTcJgGitHjQoZW7CktZJEFGCAiEAngbPZkat8cdZwRJeLtNhPT2QiZ9eKJpAoSiym23tsfs=
-serial 13
+H3VRMP-LOADERS 1 MEUCIQCKnsMhvfFFN/P7yx/QXq4Masb9jiJk775yqaRansptdQIgGzp/fWRg0AZ/q4AAtY81OL173+pTvlpMvbitmj6iZnU=
+serial 14
 patcher 20 1.8 23348542 79a24499a63c3f6cc006950b58e327c0775bc4a44751efdb2f21b69623361a10 https://github.com/xavier162/footlong-patcher/releases/download/v1.8/FootlongPatcher.apk
+pcpatcher 2 1.1 https://github.com/xavier162/footlong-patcher/releases/tag/venture-1.1
 loader 2.10 needs 12
 game 200599 20261215C
 file libEOSSDK.so 25670048 39555e023532f4c15e92801f3b053355b89e9b644ec109780fbd4634fedd1cf7 loaders/2.10/libEOSSDK.so

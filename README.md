@@ -49,7 +49,7 @@ in Settings > System > Developer options > Wireless debugging, then press **Try 
 
 ## On PC (Venture)
 
-**[Download Footlong Patcher for Venture](https://github.com/xavier162/footlong-patcher/releases/download/venture-1.0/FootlongPatcherForVenture.zip)** (Windows)
+**[Download Footlong Patcher for Venture](https://github.com/xavier162/footlong-patcher/releases/download/venture-1.1/FootlongPatcherForVenture.zip)** (Windows)
 
 The same mod loader for the game in Venture on your PC. Unzip it and open **Footlong Patcher for Venture.exe**.
 
@@ -59,6 +59,8 @@ The same mod loader for the game in Venture on your PC. Unzip it and open **Foot
 
 **When Venture updates the game:** open the patcher and press **Add mod loader** again. Close the game in Venture before you
 press anything. **Remove mod loader** puts the original game file back; your saves and mods stay.
+
+**Stuck on the first loading screen after patching with 1.0?** Get 1.1 and press **Patch again**.
 
 Windows may warn you the first time you open it, because the program isn't signed. Press **More info** > **Run anyway**.
 

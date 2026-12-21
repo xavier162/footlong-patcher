@@ -1,5 +1,12 @@
 # What changed
 
+## Footlong Patcher for Venture 1.1 (2026-12-21)
+
+- Fixed: after patching, the game could stay on its first loading screen (game version 20261215C). The patched game now keeps
+  the original game file's signature, which the game checks when it starts.
+- Patched with 1.0? Open 1.1 and press **Patch again** (it tells you to). Your saves and mods are not touched.
+- Finds the game when Venture keeps its games in another folder (Venture's games folder setting, for example on another drive).
+
 ## Footlong Patcher for Venture 1.0 (2026-12-21)
 
 - New: a Windows patcher for the game in Venture on PC. It adds the same mod loader as the Quest patcher, from the same signed
